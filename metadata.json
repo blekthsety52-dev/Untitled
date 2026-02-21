@@ -1,0 +1,5 @@
+{
+  "name": "Diamond AI Trader",
+  "description": "AI-powered cryptocurrency trading bot system utilizing the Diamond Proxy Pattern architecture.",
+  "requestFramePermissions": []
+}
